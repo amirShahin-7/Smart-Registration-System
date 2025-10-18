@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="auther" content="Amir Shahin" />
+    <title>Sign Up</title>
+    <link rel="icon" href="./favicon_io/favicon.ico" />
+
+    <!-- ===== Bootstrap ===== -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ===== Main Style sheet ===== -->
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <main
+      class="text-center d-flex flex-column justify-content-center align-items-center"
+    >
+      <section class="container px-3 px-md-5">
+        <div class="box m-auto w-75 p-5">
+          <h1 class="text-info py-3">Smart Registration System</h1>
+          <input
+            id="signUpUsername"
+            class="form-control my-3 bg-transparent text-white"
+            placeholder="Enter your Name"
+            type="text"
+          />
+          <p id="nameMsg" class="text-danger d-none"></p>
+
+          <input
+            id="signUpEmail"
+            class="form-control my-3 bg-transparent text-white"
+            placeholder="Enter your Email"
+            type="text"
+          />
+          <p id="emailMsg" class="text-danger d-none"></p>
+
+          <input
+            id="signUpPassword"
+            class="form-control my-3 bg-transparent text-white"
+            placeholder="Enter your Password"
+            type="password"
+          />
+          <p id="passwordMsg" class="text-danger d-none"></p>
+          <p id="allMsg" class="d-none mt-2 fw-bold"></p>
+          <button id="signupBtn" class="btn btn-outline-info w-100 my-3">
+            Sign Up
+          </button>
+          <p class="text-white">
+            You have an account?
+            <a class="text-white" href="/">Login</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

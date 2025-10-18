@@ -1,0 +1,35 @@
+*,
+*::before,
+::after {
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+main {
+  min-height: 75vh;
+}
+body {
+  font-family: sans-serif;
+  background: #24353f;
+  margin: 0;
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+}
+
+.box {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+button:hover {
+  color: #fff !important;
+}
+
+input::placeholder {
+  color: rgb(182, 182, 182) !important;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="auther" content="Amir Shahin" />
+    <title>Smart Registration System</title>
+    <link rel="icon" href="./favicon_io/favicon.ico" />
+    <!-- ===== Bootstrap ===== -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ===== Main Style sheet ===== -->
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <main
+      class="text-center d-flex flex-column justify-content-center align-items-center px-3 px-md-5"
+    >
+      <section class="container">
+        <div class="box m-auto w-75 p-5">
+          <h1 class="text-info py-3">Smart Registration System</h1>
+
+          <input
+            id="loginEmail"
+            class="form-control my-3 bg-transparent text-white"
+            placeholder="Enter your email"
+            type="text"
+          />
+
+          <input
+            id="loginPassword"
+            class="form-control my-3 bg-transparent text-white"
+            placeholder="Enter your password"
+            type="password"
+          />
+          <p id="invalidMsgLogin" class="m-2 fw-bold d-none"></p>
+          <button id="loginBtn" class="btn btn-outline-info w-100 my-3">
+            Login
+          </button>
+          <p class="text-white">
+            Don’t have an account?
+            <a class="text-white" href="signup.html">Sign Up</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
